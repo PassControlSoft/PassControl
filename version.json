@@ -2,5 +2,6 @@
   "version": "1.2.6",
   "url": "https://github.com/PassControlSoft/PassControl/releases/download/v1.0.0/PassControl_Setup_v1.2.6.exe",
   "sha256": "8b15a54e70052f298103e329b62cfc0c104f1100ad8e59bd92c47dbc858ccb95",
-  "notas": "Caja con apertura y cierre, cola de WhatsApp, menús a elección y socios sin asistir"
+  "notas": "Caja con apertura y cierre, cola de WhatsApp, menús a elección y socios sin asistir",
+  "obligatoria": true
 }
