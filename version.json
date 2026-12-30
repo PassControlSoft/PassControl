@@ -1,7 +1,7 @@
 {
-  "version": "1.2.6",
-  "url": "https://github.com/PassControlSoft/PassControl/releases/download/v1.0.0/PassControl_Setup_v1.2.6.exe",
-  "sha256": "8b15a54e70052f298103e329b62cfc0c104f1100ad8e59bd92c47dbc858ccb95",
-  "notas": "Caja con apertura y cierre, cola de WhatsApp, menús a elección y socios sin asistir",
-  "obligatoria": true
+  "version": "1.2.7",
+  "url": "https://github.com/PassControlSoft/PassControl/releases/download/v1.0.0/PassControl_Setup_v1.2.7.exe",
+  "sha256": "5f71e4c343d82b3e8d2310de10f1d2ac8fa7b74b2a2c1dfb9769ad04ffa8bdbb",
+  "notas": "Se actualiza sola y permite mandar la rutina en PDF por WhatsApp",
+  "obligatoria": false
 }
